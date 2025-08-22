@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <PreferenceCategory
+        android:title="!string/view_prefs"
+        android:key="view_prefs">
+        <ListPreference
+            android:title="!string/tab_mode"
+            android:key="tab_mode"
+            android:summary="Select tab mode"
+            android:defaultValue="visible"
+            android:dialogTitle="!string/choose_tab_mode"
+            android:entryValues="@array/tab_mode_values" />
+        <ListPreference
+            android:title="!string/theme"
+            android:key="theme"
+            android:summary="Select theme"
+            android:defaultValue="white"
+            android:dialogTitle="!string/choose_theme" />
+        <ListPreference
+            android:title="!string/folder_colours"
+            android:key="folder_colour"
+            android:summary="Select list folder colour"
+            android:defaultValue="default"
+            android:dialogTitle="!string/choose_folder_colour"
+            android:entryValues="@array/folder_colour_values" />
+        <ListPreference
+            android:title="!string/icon_set"
+            android:key="icon_set"
+            android:summary="Select list icon set"
+            android:defaultValue="default"
+            android:dialogTitle="!string/choose_icon_set"
+            android:entryValues="@array/icon_set_values" />
+        <CheckBoxPreference
+            android:title="!string/folders_first_title"
+            android:key="folders_first"
+            android:summary="This is a check box" />
+        <CheckBoxPreference
+            android:title="!string/show_hidden"
+            android:key="show_hidden_files"
+            android:summary="Hidden files will be displayed"
+            android:defaultValue="true" />
+        <CheckBoxPreference
+            android:title="!string/show_thumbs"
+            android:key="show_thumbnails"
+            android:summary="Image thumbnails will be displayed"
+            android:defaultValue="true" />
+        <CheckBoxPreference
+            android:title="!string/show_friendly"
+            android:key="show_friendly_sizes"
+            android:summary="Sizes will be displayed in K, MB or GB where appropriate."
+            android:defaultValue="true" />
+        <ListPreference
+            android:title="!string/info_mode"
+            android:key="info_mode"
+            android:summary="Select info bar mode"
+            android:defaultValue="0"
+            android:dialogTitle="!string/info_mode2"
+            android:entryValues="@array/info_mode_values" />
+        <ListPreference
+            android:title="!string/languages"
+            android:key="languages"
+            android:summary="Select language"
+            android:defaultValue="-1"
+            android:dialogTitle="!string/languages_view"
+            android:entryValues="@array/language_values" />
+    </PreferenceCategory>
+    <PreferenceCategory
+        android:title="!string/ui_prefs"
+        android:key="ui_prefs">
+        <CheckBoxPreference
+            android:title="!string/show_add_button"
+            android:key="show_add_button"
+            android:summary="Add button will be displayed"
+            android:defaultValue="true" />
+        <CheckBoxPreference
+            android:title="!string/include_new_options_in_menu"
+            android:key="include_new_options_in_menu"
+            android:summary=""
+            android:defaultValue="false" />
+        <ListPreference
+            android:title="!string/tab_size"
+            android:key="tab_size"
+            android:summary="Select tab size"
+            android:defaultValue="medium"
+            android:dialogTitle="!string/choose_tab_size"
+            android:entryValues="@array/tab_size_values" />
+    </PreferenceCategory>
+    <PreferenceCategory
+        android:title="!string/archive_prefs"
+        android:key="archive_prefs">
+        <EditTextPreference
+            android:title="!string/zip_folder"
+            android:key="zip_destination_folder"
+            android:summary="New zip/tar files will be created in this folder" />
+        <EditTextPreference
+            android:title="!string/extract_folder"
+            android:key="zip_extract_folder"
+            android:summary="Zip/tar files will be extracted to this folder" />
+    </PreferenceCategory>
+    <PreferenceCategory
+        android:title="!string/general_prefs"
+        android:key="general_prefs">
+        <EditTextPreference
+            android:title="!string/ext_sd_path"
+            android:key="ext_sd_path"
+            android:summary="This is the folder representing the external SD card" />
+        <CheckBoxPreference
+            android:title="!string/legacy_long_click"
+            android:key="legacy_long_click"
+            android:summary="This is a check box"
+            android:defaultValue="false" />
+    </PreferenceCategory>
+    <PreferenceCategory
+        android:title="!string/startup_prefs"
+        android:key="startup_prefs">
+        <CheckBoxPreference
+            android:title="!string/remember_paths"
+            android:key="remember_paths"
+            android:summary="This is a check box"
+            android:defaultValue="true" />
+    </PreferenceCategory>
+    <PreferenceCategory
+        android:title="!string/usb_otg_prefs"
+        android:key="usb_otg_prefs">
+        <CheckBoxPreference
+            android:title="!string/usb_auto_startup"
+            android:key="usb_auto_startup"
+            android:summary="This is a check box"
+            android:defaultValue="false" />
+    </PreferenceCategory>
+    <PreferenceCategory
+        android:title="!string/diagnostics"
+        android:key="diagnostic_prefs">
+        <CheckBoxPreference
+            android:title="!string/enable_diagnostics"
+            android:key="enable_diagnostics"
+            android:summary="This is a check box"
+            android:defaultValue="false" />
+        <Preference
+            android:title="!string/delete_diagnostic_logs"
+            android:key="delete_diagnostic_logs"
+            android:summary="This is a check box" />
+        <Preference
+            android:title="!string/send_diagnostics"
+            android:key="send_diagnostics"
+            android:summary="This is a check box" />
+    </PreferenceCategory>
+</PreferenceScreen>

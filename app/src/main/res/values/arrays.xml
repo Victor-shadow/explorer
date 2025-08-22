@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="tab_mode_values" />
+    <string-array name="folder_colour_values" />
+    <string-array name="icon_set_values" />
+    <string-array name="info_mode_values" />
+    <string-array name="language_values" />
+    <string-array name="tab_size_values" />
+</resources>

@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Base Palette -->
+    <color name="black">#ff000000</color>
+    <color name="white">#ffffffff</color>
+    <color name="transparent">#00000000</color>
+
+    <color name="cyan">#ff00ffff</color>
+    <color name="dark_grey">#ff444444</color>
+    <color name="grey">#ff888888</color>
+    <color name="light_grey">#ffcccccc</color>
+    <color name="medium_dark_grey">#ffaaaaaa</color>
+    <color name="medium_grey">#ff666666</color>
+    <color name="mid_grey">#ff555555</color>
+    <color name="very_dark_grey">#ff1c1c1c</color>
+
+    <color name="light_blue">#ff039be5</color>
+    <color name="solid_blue">#ff0000ff</color>
+    <color name="solid_green">#ff00ff00</color>
+    <color name="solid_red">#ffff0000</color>
+    <color name="solid_yellow">#ffffff00</color>
+
+    <!-- Material Design Palette (Subset used by AppCompat/Material Components) -->
+    <!-- It's generally good to keep these if your app directly uses them or you've copied them from Material guidelines -->
+    <!-- If these are purely for library internal use, they might be candidates for removal if you're sure they aren't referenced -->
+    <color name="material_deep_teal_200" tools:ignore="PrivateResource">#ff80cbc4</color>
+    <color name="material_deep_teal_500" tools:ignore="PrivateResource">#ff009688</color>
+    <color name="material_grey_50" tools:ignore="PrivateResource">#fffafafa</color>
+    <color name="material_grey_100" tools:ignore="PrivateResource">#fff5f5f5</color>
+    <color name="material_grey_300" tools:ignore="PrivateResource">#ffe0e0e0</color>
+    <color name="material_grey_600" tools:ignore="PrivateResource">#ff757575</color>
+    <color name="material_grey_800" tools:ignore="PrivateResource">#ff424242</color>
+    <color name="material_grey_850" tools:ignore="PrivateResource">#ff303030</color>
+    <color name="material_grey_900" tools:ignore="PrivateResource">#ff212121</color>
+    <color name="material_blue_grey_800" tools:ignore="PrivateResource">#ff37474f</color>
+    <color name="material_blue_grey_900" tools:ignore="PrivateResource">#ff263238</color>
+    <color name="material_blue_grey_950" tools:ignore="PrivateResource">#ff21272b</color>
+
+    <!-- AppCompat/AndroidX Library Colors (Generally keep these as named, even if values are common) -->
+    <color name="abc_input_method_navigation_guard">@android:color/black</color>
+    <color name="abc_search_url_text_normal" tools:ignore="PrivateResource">#ff7fa87f</color>
+    <color name="abc_search_url_text_pressed" tools:ignore="PrivateResource">@android:color/black</color>
+    <color name="abc_search_url_text_selected" tools:ignore="PrivateResource">@android:color/black</color>
+
+    <color name="accent_material_dark" tools:ignore="PrivateResource">@color/material_deep_teal_200</color>
+    <color name="accent_material_light" tools:ignore="PrivateResource">@color/material_deep_teal_500</color>
+    <color name="background_floating_material_dark" tools:ignore="PrivateResource">@color/material_grey_800</color>
+    <color name="background_floating_material_light" tools:ignore="PrivateResource">@color/white</color>
+    <color name="background_material_dark" tools:ignore="PrivateResource">@color/material_grey_850</color>
+    <color name="background_material_light" tools:ignore="PrivateResource">@color/material_grey_50</color>
+
+    <color name="bright_foreground_disabled_material_dark" tools:ignore="PrivateResource">#80ffffff</color>
+    <color name="bright_foreground_disabled_material_light" tools:ignore="PrivateResource">#80000000</color>
+    <color name="bright_foreground_inverse_material_dark" tools:ignore="PrivateResource">@color/bright_foreground_material_light</color>
+    <color name="bright_foreground_inverse_material_light" tools:ignore="PrivateResource">@color/bright_foreground_material_dark</color>
+    <color name="bright_foreground_material_dark" tools:ignore="PrivateResource">@color/white</color>
+    <color name="bright_foreground_material_light" tools:ignore="PrivateResource">@android:color/black</color>
+
+    <color name="button_material_dark" tools:ignore="PrivateResource">#ff5a595b</color>
+    <color name="button_material_light" tools:ignore="PrivateResource">#ffd6d7d7</color>
+
+    <color name="dim_foreground_disabled_material_dark" tools:ignore="PrivateResource">#80bebebe</color>
+    <color name="dim_foreground_disabled_material_light" tools:ignore="PrivateResource">#80323232</color>
+    <color name="dim_foreground_material_dark" tools:ignore="PrivateResource">#ffbebebe</color>
+    <color name="dim_foreground_material_light" tools:ignore="PrivateResource">#ff323232</color> <!-- design_snackbar_background_color is the same -->
+
+    <color name="error_color_material_dark" tools:ignore="PrivateResource">#ffff7043</color>
+    <color name="error_color_material_light" tools:ignore="PrivateResource">#ffff5722</color>
+
+    <color name="foreground_material_dark" tools:ignore="PrivateResource">@color/white</color>
+    <color name="foreground_material_light" tools:ignore="PrivateResource">@android:color/black</color>
+
+    <color name="highlighted_text_material_dark" tools:ignore="PrivateResource">#6680cbc4</color>
+    <color name="highlighted_text_material_light" tools:ignore="PrivateResource">#66009688</color>
+
+    <color name="primary_dark_material_dark" tools:ignore="PrivateResource">@android:color/black</color>
+    <color name="primary_dark_material_light" tools:ignore="PrivateResource">@color/material_grey_600</color>
+    <color name="primary_material_dark" tools:ignore="PrivateResource">@color/material_grey_900</color>
+    <color name="primary_material_light" tools:ignore="PrivateResource">@color/material_grey_100</color>
+
+    <color name="primary_text_default_material_dark" tools:ignore="PrivateResource">@color/white</color>
+    <color name="primary_text_default_material_light" tools:ignore="PrivateResource">#de000000</color> <!-- Used by body_text_1, box_primary_text, common_google_signin_btn_text_light_pressed -->
+    <color name="primary_text_disabled_material_dark" tools:ignore="PrivateResource">#4dffffff</color>
+    <color name="primary_text_disabled_material_light" tools:ignore="PrivateResource">#39000000</color>
+
+    <color name="ripple_material_dark" tools:ignore="PrivateResource">#33ffffff</color> <!-- dark_ripple_color is the same -->
+    <color name="ripple_material_light">#1f000000</color> <!-- light_ripple_color, common_google_signin_btn_text_dark_disabled etc. are the same -->
+
+    <color name="secondary_text_default_material_dark" tools:ignore="PrivateResource">#b3ffffff</color>
+    <color name="secondary_text_default_material_light">#8a000000</color> <!-- body_text_2 is the same -->
+    <color name="secondary_text_disabled_material_dark" tools:ignore="PrivateResource">#36ffffff</color>
+    <color name="secondary_text_disabled_material_light" tools:ignore="PrivateResource">#24000000</color>
+
+    <color name="switch_thumb_disabled_material_dark" tools:ignore="PrivateResource">#ff616161</color>
+    <color name="switch_thumb_disabled_material_light" tools:ignore="PrivateResource">#ffbdbdbd</color>
+    <color name="switch_thumb_normal_material_dark" tools:ignore="PrivateResource">#ffbdbdbd</color>
+    <color name="switch_thumb_normal_material_light" tools:ignore="PrivateResource">#fff1f1f1</color>
+
+    <!-- Design Library Colors (Generally keep these as named) -->
+    <color name="design_bottom_navigation_shadow_color" tools:ignore="PrivateResource">#14000000</color> <!-- design_fab_shadow_mid_color is the same -->
+    <color name="design_default_color_primary">#ff3f51b5</color> <!-- theme_primary is the same -->
+    <color name="design_default_color_primary_dark">#ff303f9f</color> <!-- theme_primary_dark is the same -->
+    <color name="design_fab_shadow_end_color" tools:ignore="PrivateResource">@color/transparent</color>
+    <color name="design_fab_shadow_mid_color" tools:ignore="PrivateResource">#14000000</color>
+    <color name="design_fab_shadow_start_color" tools:ignore="PrivateResource">#44000000</color> <!-- body_text_disabled is the same -->
+    <color name="design_fab_stroke_end_inner_color" tools:ignore="PrivateResource">#0a000000</color>
+    <color name="design_fab_stroke_end_outer_color" tools:ignore="PrivateResource">#0f000000</color>
+    <color name="design_fab_stroke_top_inner_color" tools:ignore="PrivateResource">#1affffff</color>
+    <color name="design_fab_stroke_top_outer_color" tools:ignore="PrivateResource">#2effffff</color>
+    <color name="design_snackbar_background_color" tools:ignore="PrivateResource">#ff323232</color>
+
+    <!-- Material Components Library Colors (Generally keep these as named) -->
+    <color name="mtrl_btn_bg_color_disabled">@color/ripple_material_light</color> <!-- Value #1f000000 -->
+    <color name="mtrl_btn_text_color_disabled" tools:ignore="PrivateResource">#61000000</color>
+    <color name="mtrl_btn_transparent_bg_color" tools:ignore="PrivateResource">@color/transparent</color>
+    <color name="mtrl_scrim_color" tools:ignore="PrivateResource">#52000000</color>
+    <color name="mtrl_textinput_default_box_stroke_color" tools:ignore="PrivateResource">#6b000000</color>
+    <color name="mtrl_textinput_disabled_color" tools:ignore="PrivateResource">@color/ripple_material_light</color> <!-- Value #1f000000 -->
+    <color name="mtrl_textinput_filled_box_default_background_color" tools:ignore="PrivateResource">#0a000000</color>
+    <color name="mtrl_textinput_hovered_box_stroke_color" tools:ignore="PrivateResource">@color/primary_text_default_material_light</color> <!-- Value #de000000 -->
+
+    <!-- CardView Specific Colors -->
+    <color name="cardview_dark_background">@color/material_grey_800</color> <!-- Value #ff424242 -->
+    <color name="cardview_light_background">@color/white</color>
+    <color name="cardview_shadow_end_color">#03000000</color>
+    <color name="cardview_shadow_start_color">#37000000</color>
+
+    <!-- Common Google Sign In Button Colors -->
+    <color name="common_google_signin_btn_text_dark_default">@color/white</color>
+    <color name="common_google_signin_btn_text_dark_disabled">@color/ripple_material_light</color> <!-- Value #1f000000 -->
+    <color name="common_google_signin_btn_text_dark_focused">@android:color/black</color>
+    <color name="common_google_signin_btn_text_dark_pressed">@color/white</color>
+    <color name="common_google_signin_btn_text_light_default">#90000000</color>
+    <color name="common_google_signin_btn_text_light_disabled">@color/ripple_material_light</color> <!-- Value #1f000000 -->
+    <color name="common_google_signin_btn_text_light_focused">#90000000</color>
+    <color name="common_google_signin_btn_text_light_pressed">@color/primary_text_default_material_light</color> <!-- Value #de000000 -->
+
+    <!-- App Specific Semantic Colors -->
+    <color name="body_text_1">@color/primary_text_default_material_light</color> <!-- #de000000 -->
+    <color name="body_text_1_inverse">#deffffff</color>
+    <color name="body_text_2">@color/secondary_text_default_material_light</color> <!-- #8a000000 -->
+    <color name="body_text_2_inverse">#8affffff</color>
+    <color name="body_text_3">#60000000</color>
+    <color name="body_text_disabled">@color/design_fab_shadow_start_color</color> <!-- #44000000 -->
+
+    <color name="box_accent">#ff00adef</color>
+    <color name="box_background">#ffeeeeee</color>
+    <color name="box_hint_foreground">#80000000</color>
+    <color name="box_logo_background">#ff195eae</color>
+    <color name="box_logo_description">#ff80afd2</color>
+    <color name="box_primary_text">@color/primary_text_default_material_light</color> <!-- #de000000 -->
+
+    <color name="dark_divider">#32000000</color>
+    <color name="dark_ripple_color">@color/ripple_material_dark</color> <!-- #33ffffff -->
+    <color name="light_ripple_color">@color/ripple_material_light</color> <!-- #1f000000 -->
+
+    <color name="fab_color_1">#ffff5252</color>
+    <color name="fab_color_1_muted">#ffff8080</color>
+    <color name="fab_color_2">#ff9c27b0</color>
+    <color name="fab_color_2_muted">#ffa56ab0</color>
+
+    <color name="gray_background">#ffe5e5e5</color>
+
+    <color name="navdrawer_background">@color/white</color>
+    <color name="navdrawer_icon_tint">@color/grey</color> <!-- #ff888888 -->
+    <color name="navdrawer_icon_tint_selected">?colorPrimary</color>
+    <color name="navdrawer_text_color">@color/body_text_1</color>
+    <color name="navdrawer_text_color_inverse">@color/body_text_1_inverse</color>
+    <color name="navdrawer_text_color_selected">?colorPrimary</color>
+
+    <color name="notification_action_color_filter">@color/white</color>
+    <color name="notification_icon_bg_color">#ff9e9e9e</color>
+
+    <color name="preference_fallback_accent_color">#ff008577</color>
+
+    <color name="session_photo_scrim">#66000000</color>
+    <color name="slider_background_dark">#c0050505</color>
+    <color name="slider_background_light">#e0f5f5f5</color>
+
+    <color name="text_search_highlight_background_dark">@color/light_blue</color>
+    <color name="text_search_highlight_background_light">@color/solid_yellow</color>
+    <color name="text_search_selected_background_dark">@color/solid_red</color>
+    <color name="text_search_selected_background_light">@color/solid_red</color>
+
+    <!-- Theme Colors -->
+    <!-- Theme 1 (Default Material Design) -->
+    <color name="theme_primary">@color/design_default_color_primary</color> <!-- #ff3f51b5 -->
+    <color name="theme_primary_dark">@color/design_default_color_primary_dark</color> <!-- #ff303f9f -->
+    <color name="theme_accent_1">#ff00b0ff</color>
+    <color name="theme_accent_3">#ffe91e63</color>
+
+    <!-- Theme 2 -->
+    <color name="theme2_primary">#ff388e3c</color>
+    <color name="theme2_primary_dark">#ff1b5e20</color>
+    <color name="theme2_accent_1">#ff00c853</color>
+    <color name="theme2_accent_2">@color/theme6_primary</color> <!-- #fff44336 -->
+
+    <!-- Theme 4 -->
+    <color name="theme4_primary">@color/material_deep_teal_500</color> <!-- #ff009688 -->
+    <color name="theme4_primary_dark">#ff00796b</color>
+    <color name="theme4_accent_1">#ff00bfa5</color>
+    <color name="theme4_accent_3">@color/theme6_primary</color> <!-- #fff44336 -->
+
+    <!-- Theme 5 (Dark theme elements) -->
+    <color name="theme5_primary">@color/material_grey_900</color> <!-- #ff212121 -->
+    <color name="theme5_primary_dark">@color/black</color> <!-- #ff000000 -->
+    <color name="theme5_accent_1">@color/material_grey_850</color> <!-- #ff303030 -->
+    <color name="theme5_accent_5">@color/light_blue</color> <!-- #ff039be5 -->
+
+    <!-- Theme 6 -->
+    <color name="theme6_primary">#fff44336</color>
+    <color name="theme6_primary_dark">#ffd32f2f</color>
+    <color name="theme6_accent_1">#ffef9a9a</color>
+    <color name="theme6_accent_6">#ff4caf50</color>
+
+    <!-- Theme 7 -->
+    <color name="theme7_primary">#ff607d8b</color>
+    <color name="theme7_primary_dark">#ff455a64</color>
+    <color name="theme7_accent_1">#ffb0bec5</color>
+    <color name="theme7_accent_7">@color/light_blue</color> <!-- #ff039be5 -->
+
+    <color name="tooltip_background_dark" tools:ignore="PrivateResource">#e6616161</color>
+    <color name="tooltip_background_light" tools:ignore="PrivateResource">#e6ffffff</color>
+    <color name="translucent_actionbar_background">#cc3f51b5</color> <!-- This is theme_primary with alpha -->
+
+</resources>
